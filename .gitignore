@@ -1,0 +1,5 @@
+data/
+*.zip
+*.md5
+.venv/
+.ipynb_checkpoints/
