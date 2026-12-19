@@ -1,0 +1,3 @@
+model,hyperparameters,train_rows,train_time_s,val_PR_AUC_subsample,val_PR_AUC_full_train,inference_ms_per_10k
+Logistic regression,C=10,1539412,50.7,0.9778426681998225,0.977705496647942,0.37
+HistGradientBoosting,"learning_rate=0.05, max_leaf_nodes=127",1539412,54.1,0.9999223191580611,0.9999518013874789,51.32
