@@ -3,3 +3,4 @@ data/
 *.md5
 .venv/
 .ipynb_checkpoints/
+__pycache__/
