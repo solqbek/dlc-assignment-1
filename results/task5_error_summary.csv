@@ -1,0 +1,5 @@
+,flows,no payload (0 bytes) %,median packets (fwd + bwd),median Flow Duration (us)
+missed attacks (FN),194,47.42268041237113,2.0,743.5
+false alarms (FP),97,74.22680412371135,6.0,1023464.0
+detected attacks (TP),50233,5.086297852009635,11.0,63135812.0
+correct BENIGN (TN),279350,9.916950062645427,4.0,58877.5
