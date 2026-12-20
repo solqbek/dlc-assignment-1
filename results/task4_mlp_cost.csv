@@ -1,0 +1,2 @@
+model,parameters,train_device,train_time_s_mean,train_time_s_std,train_time_s_total_3_seeds,search_time_s_total_6_settings,inference_ms_per_10k_GPU,inference_ms_per_10k_CPU
+"MLP hidden=(256, 128), lr=0.001",49665,NVIDIA GeForce RTX 4060 Laptop GPU,174.5,50.8,523.4,291.3,0.68,5.53
