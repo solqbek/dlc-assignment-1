@@ -1,0 +1,5 @@
+group,test rows,attacks,FN,FP,"errors per 100,000 flows",PR_AUC
+"naive test: copy in train, same answer",92446,22409,30,49,85.45529281959199,0.9999692158336315
+naive test: conflict (opposite answer in train),11247,11075,33,159,1707.1218991731128,0.9940410365779582
+naive test: no copy in train,320919,50563,160,129,90.05387652335948,0.9999367217082258
+"clean test (Task 5, no copies in train)",329874,50427,194,97,88.21550046381346,0.9999345913899721
