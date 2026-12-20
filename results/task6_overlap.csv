@@ -1,0 +1,6 @@
+,clean pipeline,naive pipeline
+test rows,329874.0,424612.0
+test rows with an exact copy in train,0.0,103693.0
+"share of the test set, %",0.0,24.420647555886315
+... same answer in train,0.0,92446.0
+... conflict (opposite answer in train),0.0,11247.0
